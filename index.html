@@ -1,0 +1,840 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>शुभ विवाह | लोकेन्द्र सिंह एवं ललिता कंवर</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --purple: #6e527e;
+  --light-purple: #f1e8f5;
+  --gold: #c49a50;
+  --dark: #3d2c43;
+  --cream: #fffaf2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+section {
+  padding: 65px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+h1, h2, h3 {
+  color: var(--purple);
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 2.1;
+  font-size: 20px;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.small-line {
+  width: 85px;
+  height: 4px;
+  background: var(--gold);
+  margin: 18px auto 30px;
+}
+
+/* OPENING */
+
+.opening {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 15px;
+  background: linear-gradient(
+    rgba(255,250,242,.88),
+    rgba(241,232,245,.94)
+  );
+  border: 8px double var(--gold);
+  cursor: pointer;
+}
+
+.opening-content {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  padding: 20px 12px;
+  text-align: center;
+  animation: fadeIn 2s ease;
+}
+
+.ganesh-logo {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.opening h1 {
+  font-size: clamp(35px, 7vw, 52px);
+  margin: 18px 0;
+}
+
+.opening .blessing {
+  font-size: 19px;
+  color: var(--gold);
+}
+
+.opening .names {
+  font-size: clamp(27px, 6vw, 42px);
+  margin: 25px 0;
+  color: var(--purple);
+  line-height: 1.8;
+}
+
+.opening .date {
+  letter-spacing: clamp(2px, 1.5vw, 8px);
+  color: var(--dark);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(17px, 4vw, 25px);
+}
+
+.opening .tap-hint {
+  font-size: 14px;
+  color: var(--gold);
+  margin-top: 25px;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(140deg, #eee2f3, #fffaf2);
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--gold);
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 7vw, 58px);
+}
+
+.hero .ampersand {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  color: var(--gold);
+  margin: 10px;
+}
+
+.hero .subtitle {
+  margin-top: 18px;
+  font-size: 20px;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+  background: var(--purple);
+  color: white;
+}
+
+.countdown h2 {
+  color: white;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 600px;
+  margin: 30px auto 0;
+}
+
+.time-box {
+  padding: 18px 8px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+}
+
+.time-box span {
+  display: block;
+  font-size: 30px;
+  color: #ffe1a6;
+  font-family: 'Playfair Display', serif;
+}
+
+.time-box small {
+  font-size: 14px;
+}
+
+/* FAMILY */
+
+.family {
+  background: #fffaf2;
+}
+
+.family-card {
+  padding: 25px;
+  border: 1px solid #dfc99e;
+  border-radius: 15px;
+  background: white;
+  margin: 20px auto;
+  max-width: 650px;
+}
+
+.family-card h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+/* EVENTS */
+
+.events {
+  background: var(--light-purple);
+}
+
+.event-card {
+  background: white;
+  border: 1px solid #ddc89e;
+  border-radius: 15px;
+  padding: 23px 18px;
+  margin: 18px auto;
+  max-width: 650px;
+  box-shadow: 0 5px 18px rgba(60,35,70,.06);
+}
+
+.event-card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.event-date {
+  color: var(--gold);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* VENUE */
+
+.venue {
+  background: #fffaf2;
+}
+
+.map-button {
+  display: inline-block;
+  background: var(--purple);
+  color: white;
+  text-decoration: none;
+  padding: 13px 28px;
+  border-radius: 30px;
+  margin-top: 20px;
+  border: 1px solid var(--gold);
+  font-size: 17px;
+}
+
+.map-button:hover {
+  background: var(--gold);
+}
+
+/* GALLERY */
+
+.gallery {
+  background: var(--light-purple);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  max-width: 650px;
+  margin: 25px auto;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain;
+  border-radius: 20px;
+  border: 5px solid white;
+  background: white;
+  box-shadow: 0 5px 18px rgba(0,0,0,.15);
+}
+
+/* CLOSING */
+
+.closing p {
+  font-size: 27px !important;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+.closing h2 {
+  font-size: 34px !important;
+  line-height: 1.5;
+}
+
+.closing .signature {
+  font-size: 42px !important;
+  line-height: 1.5;
+  color: #ffdf9e;
+}
+
+/* MUSIC BUTTON */
+
+.music-button {
+  position: fixed;
+  right: 15px;
+  bottom: 18px;
+  z-index: 1000;
+  background: var(--purple);
+  color: white;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 12px 17px;
+  font-family: inherit;
+  font-size: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.2);
+}
+
+/* PETALS */
+
+.petal {
+  position: fixed;
+  top: -30px;
+  z-index: 5;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 500px) {
+  section {
+    padding: 50px 16px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  .closing p {
+    font-size: 22px !important;
+  }
+
+  .closing h2 {
+    font-size: 29px !important;
+  }
+
+  .closing .signature {
+    font-size: 36px !important;
+  }
+
+  .countdown-grid {
+    gap: 7px;
+  }
+
+  .time-box {
+    padding: 13px 4px;
+  }
+
+  .time-box span {
+    font-size: 24px;
+  }
+
+  .time-box small {
+    font-size: 12px;
+  }
+
+  .gallery-grid img {
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+  }
+
+  .music-button {
+    font-size: 12px;
+    padding: 10px 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- OPENING -->
+<section class="opening" id="openingScreen" onclick="openInvitation()">
+  <div class="opening-content">
+
+    <img src="./ganesh-logo.png"
+         class="ganesh-logo"
+         alt="श्री गणेश जी">
+
+    <p class="blessing">श्री गणेशाय नमः</p>
+    <div class="small-line"></div>
+
+    <p>शुभ विवाह</p>
+    <h1>सप्रेम आमंत्रण</h1>
+
+    <p>ईश्वर की असीम कृपा एवं बड़ों के आशीर्वाद से</p>
+
+    <div class="names">
+      चि. लोकेन्द्र सिंह कंवर
+      <br>
+      <span class="gold">एवं</span>
+      <br>
+      सौ.का. ललिता कंवर
+    </div>
+
+    <div class="small-line"></div>
+    <p class="date">25 january 2027</p>
+
+    <p class="tap-hint">संगीत सुनने के लिए स्क्रीन पर स्पर्श करें</p>
+
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <img src="couple.png" alt="लोकेन्द्र सिंह एवं ललिता कंवर">
+
+    <p class="gold">दो दिल, एक नया सफर</p>
+    <h1>लोकेन्द्र सिंह <span class="gold">&</span> ललिता कंवर </h1>
+
+    <p class="subtitle">
+      जीवन के इस शुभ अवसर पर आपकी उपस्थिति
+      हमारे लिए सौभाग्य और प्रसन्नता का विषय होगी।
+    </p>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown">
+  <div class="container">
+    <h2>शुभ विवाह में शेष समय</h2>
+    <div class="small-line"></div>
+
+    <div class="countdown-grid">
+      <div class="time-box">
+        <span id="cd-days">00</span>
+        <small>दिन</small>
+      </div>
+
+      <div class="time-box">
+        <span id="cd-hours">00</span>
+        <small>घंटे</small>
+      </div>
+
+      <div class="time-box">
+        <span id="cd-mins">00</span>
+        <small>मिनट</small>
+      </div>
+
+      <div class="time-box">
+        <span id="cd-secs">00</span>
+        <small>सेकंड</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAMILY -->
+<section class="family">
+  <div class="container">
+    <h2>सादर आमंत्रण</h2>
+    <div class="small-line"></div>
+
+    <p>
+      हमारे परिवार में आयोजित होने जा रहे इस
+      मंगलमय विवाह समारोह में आप सपरिवार पधारकर
+      वर-वधू को अपना स्नेह एवं आशीर्वाद प्रदान करें।
+    </p>
+    <div class="family-card">
+      <h3>वर पक्ष</h3>
+      <p>
+        लोकेन्द्र सिंह 
+        <br>
+        पुत्र विक्रमसिंह शेखावत
+        <br>
+        ठिकाना - सुल्ताना (झुंझुनूं)
+      </p>
+    </div>
+
+    <div class="family-card">
+      <h3>वधू पक्ष</h3>
+      <p>
+        ललिता कंवर
+        <br>
+        पुत्री ठा.सा. संदीप सिंह जी राठौड़
+        <br>
+        ठिकाना - बिराण (चुरू)
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events">
+  <div class="container">
+    <h2>शुभ विवाह समारोह</h2>
+    <div class="small-line"></div>
+
+    <div class="event-card">
+      <h3>🌼 लग्न </h3>
+      <p class="event-date">रविवार, 17 जनवरी 2027</p>
+      <p>सायं 03:15 बजे</p>
+    </div>
+
+    <div class="event-card">
+      <h3>🌺 प्रीतीभोज</h3>
+      <p class="event-date">मंगलवार, 19 जनवरी 2027</p>
+      <p>सायं 07:15 बजे</p>
+    </div>
+
+    <div class="event-card">
+      <h3>🎶 महिला संगीत</h3>
+      <p class="event-date">शनिवार, 23 जनवरी 2027</p>
+      <p>रात्री 09:15 बजे</p>
+    </div>
+
+    <div class="event-card">
+      <h3>🐎 निकासी</h3>
+      <p class="event-date">रविवार, 24 जनवरी 2027</p>
+      <p>सायं 06:15 बजे</p>
+    </div>
+ 
+
+    <div class="event-card">
+      <h3>🌸 बारात प्रस्थान</h3>
+      <p class="event-date">सोमवार, 25 जनवरी 2027</p>
+      <p>दोपहर 02:15 बजे</p>
+    </div>
+  </div>
+</section>
+
+<!-- VENUE -->
+<section class="venue">
+  <div class="container">
+    <h2>विवाह स्थल</h2>
+    <div class="small-line"></div>
+    <h3>निज निवास</h3>
+    <h3>भवानी चौक, सुलताना</h3>
+
+    <p>
+      आपका हार्दिक स्वागत एवं अभिनंदन है।
+      <br>
+      कृपया पधारकर समारोह की शोभा बढ़ाएँ।
+    </p>
+
+    <a class="map-button"
+       href="https://www.google.com/maps/dir/?api=1&destination=28.131222%2C75.611889"
+       target="_blank"
+       rel="noopener">
+      📍 रास्ता देखें
+    </a>
+  </div>
+</section>
+
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="container">
+    <h2>आपका स्वागत है</h2>
+    <div class="small-line"></div>
+
+    <p>
+      आपके आगमन से हमारे इस शुभ अवसर की
+      खुशियाँ और भी बढ़ जाएँगी।
+      <br>
+      सपरिवार पधारकर वर-वधू को अपना
+      स्नेह एवं आशीर्वाद प्रदान करें।
+    </p>
+
+    <div class="signature">निवेदक</div>
+
+    <p style="margin-top:20px;">
+      विक्रम सिंह 
+      <br>
+      रोहितास सिंह 
+      <br>
+      पुत्रगण ठा. सा. उम्मेदसिंह जी शेखावत
+      <br>
+      व समस्त शेखावत परिवार
+      <br>
+      ठिकाना सुल्ताना (झुंझुनूं)
+    </p>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<audio id="weddingMusic" loop preload="auto">
+  <source src="./wedding-music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-button" id="musicButton" onclick="toggleMusic()">
+  🎵 संगीत चालू करें
+</button>
+
+<script>
+
+/* COUNTDOWN */
+
+const weddingDate = new Date("January 25, 2027 15:15:00").getTime();
+
+function updateCountdown() {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  if (distance <= 0) {
+    document.getElementById("cd-days").textContent = "00";
+    document.getElementById("cd-hours").textContent = "00";
+    document.getElementById("cd-mins").textContent = "00";
+    document.getElementById("cd-secs").textContent = "00";
+    return;
+  }
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const secs = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+  document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+  document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+/* MUSIC */
+const weddingMusic = document.getElementById("weddingMusic");
+const musicButton = document.getElementById("musicButton");
+
+function openInvitation() {
+  weddingMusic.play()
+    .then(() => {
+      musicButton.textContent = "⏸ संगीत बंद करें";
+    })
+    .catch((error) => {
+      console.log("Music blocked:", error);
+      musicButton.textContent = "🎵 संगीत चालू करें";
+    });
+}
+
+async function toggleMusic() {
+  if (weddingMusic.paused) {
+    try {
+      await weddingMusic.play();
+      musicButton.textContent = "⏸ संगीत बंद करें";
+    } catch (error) {
+      musicButton.textContent = "🎵 संगीत चालू करें";
+    }
+  } else {
+    weddingMusic.pause();
+    musicButton.textContent = "🎵 संगीत चालू करें";
+  }
+}
+
+
+/* STEADY AUTO SCROLL */
+
+const AUTO_PAUSE_TIME = 5000;
+const SCROLL_SPEED = 25;
+
+let autoScrollPaused = false;
+let resumeTimer = null;
+let lastFrameTime = null;
+let animationFrame = null;
+let reachedBottom = false;
+
+function stopAutoScrollFrame() {
+  if (animationFrame !== null) {
+    cancelAnimationFrame(animationFrame);
+    animationFrame = null;
+  }
+}
+
+function autoScrollFrame(now) {
+  animationFrame = null;
+
+  if (document.hidden || autoScrollPaused || reachedBottom) {
+    lastFrameTime = null;
+    return;
+  }
+
+  if (lastFrameTime === null) {
+    lastFrameTime = now;
+  }
+
+  const elapsedSeconds = Math.max(0, (now - lastFrameTime) / 1000);
+  lastFrameTime = now;
+
+  const scroller = document.scrollingElement || document.documentElement;
+  const currentScroll = window.scrollY || scroller.scrollTop;
+  const maxScroll = Math.max(0, scroller.scrollHeight - window.innerHeight);
+
+  if (maxScroll - currentScroll <= 1) {
+    reachedBottom = true;
+    lastFrameTime = null;
+    return;
+  }
+
+  const nextScroll = Math.min(
+    currentScroll + SCROLL_SPEED * elapsedSeconds,
+    maxScroll
+  );
+
+  window.scrollTo(0, nextScroll);
+
+  if (maxScroll - nextScroll <= 1) {
+    reachedBottom = true;
+    lastFrameTime = null;
+    return;
+  }
+
+  animationFrame = requestAnimationFrame(autoScrollFrame);
+}
+
+function startAutoScroll() {
+  if (
+    document.hidden ||
+    autoScrollPaused ||
+    reachedBottom ||
+    animationFrame !== null
+  ) {
+    return;
+  }
+
+  lastFrameTime = null;
+  animationFrame = requestAnimationFrame(autoScrollFrame);
+}
+
+function pauseAndResumeScroll() {
+  if (reachedBottom) return;
+
+  autoScrollPaused = true;
+  stopAutoScrollFrame();
+  lastFrameTime = null;
+
+  clearTimeout(resumeTimer);
+
+  resumeTimer = setTimeout(() => {
+    autoScrollPaused = false;
+    startAutoScroll();
+  }, AUTO_PAUSE_TIME);
+}
+
+document.addEventListener(
+  "pointerdown",
+  pauseAndResumeScroll,
+  { passive: true }
+);
+
+window.addEventListener(
+  "wheel",
+  pauseAndResumeScroll,
+  { passive: true }
+);
+
+window.addEventListener(
+  "keydown",
+  pauseAndResumeScroll
+);
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    stopAutoScrollFrame();
+    lastFrameTime = null;
+  } else {
+    startAutoScroll();
+  }
+});
+
+window.addEventListener("load", startAutoScroll, { once: true });
+
+
+/* FALLING FLOWERS */
+
+function createPetal() {
+  const petal = document.createElement("div");
+  petal.className = "petal";
+  petal.textContent = Math.random() > 0.5 ? "🌸" : "🌼";
+
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.fontSize = (12 + Math.random() * 12) + "px";
+  petal.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+  document.body.appendChild(petal);
+
+  setTimeout(() => {
+    petal.remove();
+  }, 15000);
+}
+
+setInterval(createPetal, 900);
+
+</script>
+
+</body>
+</html>
